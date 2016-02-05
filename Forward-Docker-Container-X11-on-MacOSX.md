@@ -11,11 +11,12 @@ after that start xquartz
 ```
 $ open -a XQuart
 ``` 
-if echo check the value of ```DISPLAY``` env variable it have to look pretty much like this:
+check whether the value of ```DISPLAY``` env variable looks like this:
 ```
 $ echo $DISPLAY
 /private/tmp/com.apple.launchd.79nlQXeRqF/org.macosforge.xquartz:0
 ```
+
 from now on execute in your native MacOSX Terminal(for sure, it can be also iTerm)
 
 ```
